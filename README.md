@@ -100,6 +100,10 @@ Results from the saved notebook run:
 
 The training loss decreases, but translation quality is still limited: the model can produce incorrect or repetitive sentences. This is an educational baseline focused on understanding Transformer internals, not a production-ready translator.
 
+![Translation Output](img.png)
+
+The translation was close to the expected output but not fully accurate due to the limited size of the training dataset.
+
 ## Future Improvements
 
 - Clean language-mismatched and noisy training pairs.
